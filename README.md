@@ -15,6 +15,7 @@
 
 - 🎯 Currently focusing on **full-stack and cloud projects**
 - 📱 Building cross-platform apps with **Flutter**
+- ⚛️ Building web apps with **React, TypeScript and Three.js**, backed by **FastAPI**
 - ☁️ Deploying with **AWS** (S3, IAM, CloudTrail, CI/CD)
 - 🎮 Making small **JavaScript games** for fun and challenges
 - 🌱 Always learning, always shipping
@@ -26,8 +27,11 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -39,10 +43,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**3I/ATLAS Mission Planner**](https://github.com/shrishailpatil-hub/frontend) | Interactive 3D planner that simulates spacecraft interception of the interstellar object 3I/ATLAS. Pairs with a [FastAPI backend](https://github.com/shrishailpatil-hub/backend) | ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Three.js](https://img.shields.io/badge/-Three.js-000000?logo=threedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
 | [**chitale-raw-material-management**](https://github.com/shrishailpatil-hub/chitale-raw-material-management) | Raw material lifecycle management system for Chitale Bandhu | ![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white) |
 | [**my-aws-portfoilio**](https://github.com/shrishailpatil-hub/my-aws-portfoilio) | Portfolio site hosted on AWS with CI/CD, S3, CloudTrail and IAM | ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white) ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
-| [**kreomission**](https://github.com/shrishailpatil-hub/kreomission) | Game built for a Kreo mission | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-| [**Catchtheemoji**](https://github.com/shrishailpatil-hub/Catchtheemoji) | Catch-the-emoji browser game | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
+| [**Catchtheemoji**](https://github.com/shrishailpatil-hub/Catchtheemoji) | Catch-the-emoji browser game with single and multiplayer modes | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 
 ## 📊 GitHub stats
 
